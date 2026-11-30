@@ -1,0 +1,26 @@
+/*This file contains modules for existing html tags*/
+
+.greenbackground {
+    background-color: seagreen;
+    padding: 40px;
+    margin: 0;
+    border-width: 0;
+}
+
+.andyh1 {
+    font-family: sans-serif;
+    color: #08060d;
+    font-size: xxx-large;
+    font-kerning: auto;
+    font-weight: bold;
+    align-self: end;
+}
+
+.andyh2 {
+    font-family: sans-serif;
+    color: #08060d;
+    font-size: x-large;
+    font-kerning: auto;
+    font-weight: bolder;
+    align-self: center;
+}

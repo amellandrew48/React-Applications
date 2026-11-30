@@ -1,9 +1,4 @@
-body {
-    background-color: seagreen;
-    padding: 40px;
-    margin: 0;
-    border-width: 0;
-}
+/*This file contains the new containers and styles that aren't existing html tags*/
 
 contain-horizontal {
     display:flex;
@@ -36,24 +31,6 @@ div1 {
     flex-direction: row;
     justify-content: space-between;
 
-}
-
-h1 {
-    font-family: sans-serif;
-    color: #08060d;
-    font-size: xxx-large;
-    font-kerning: auto;
-    font-weight: bold;
-    align-self: end;
-}
-
-h2 {
-    font-family: sans-serif;
-    color: #08060d;
-    font-size: x-large;
-    font-kerning: auto;
-    font-weight: bolder;
-    align-self: center;
 }
 
 small-grey-text {
