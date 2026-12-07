@@ -56,14 +56,14 @@ function ImageCarousel() {
 
 function App() {
     return (<body className={styles.greenbackground}>
-        <div1>
-            <h1 className={styles.andyh1} style={{marginRight: 30}}>Andrew Amell</h1>
-            <small-grey-text>North Dakota State University - Class of 2024 | Software Developer</small-grey-text>
+        <div1 style={{display: 'flex', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center'}}>
+            <h1 className={styles.andyh1} style={{marginLeft: 40}}>Andrew Amell</h1>
+            <small-grey-text style={{marginRight: 60}}>North Dakota State University - Class of 2024 | Software Developer</small-grey-text>
         </div1>
         <contain-horizontal>
             <contain-vertical>
                 <div1 style={{height: 'stretch'}}>
-                    <contain-vertical style={{alignContent: 'center'}}><h2 className={styles.andyh2}>About Me</h2>
+                    <contain-vertical style={{alignContent: 'center'}}><h2 className={styles.andyh2} style={{alignSelf:'center', }}>About Me</h2>
 
                         {/* Figure out an actual bio to write out here I can't be bothered rn*/}
 
