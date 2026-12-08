@@ -2,9 +2,11 @@
 
 .greenbackground {
     background-color: seagreen;
-    padding: 40px;
+    padding: 0;
     margin: 0;
     border-width: 0;
+    box-sizing:border-box;
+
 }
 
 .andyh1 {

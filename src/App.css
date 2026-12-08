@@ -39,3 +39,7 @@ small-grey-text {
     font-size: medium;
 
 }
+
+#root {
+    border-inline: 0 solid var(--border);
+}
